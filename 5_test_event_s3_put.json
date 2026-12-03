@@ -1,0 +1,19 @@
+{
+  "Records": [
+    {
+      "eventSource": "aws:s3",
+      "awsRegion": "ap-south-1",
+      "eventName": "ObjectCreated:Put",
+      "s3": {
+        "bucket": {
+          "name": "<YOUR_BUCKET_NAME>",
+          "arn": "arn:aws:s3:::<YOUR_BUCKET_NAME>"
+        },
+        "object": {
+          "key": "hr_sales_snapshot.csv",
+          "size": 23081
+        }
+      }
+    }
+  ]
+}
